@@ -249,15 +249,18 @@ main {
 
 
 /* ── Screenshots ──────────────────────────────────────────────── */
+/* Desktop: all 4 phones in one row; they shrink slightly to fit (max 240px) */
 .screens {
   display: flex;
-  flex-wrap: wrap;
-  gap: 28px;
-  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 32px; /* 16px visible gap + 8px frame border each side */
+  justify-content: center;
+  padding: 8px; /* room for the outer frame border */
 }
 .phone-frame {
-  width: 240px;
-  height: 520px;
+  flex: 1 1 0;
+  max-width: 240px;
+  aspect-ratio: 240 / 520;
   border-radius: 20px;
   overflow: hidden;
   background: var(--color-surface);
@@ -409,7 +412,8 @@ main {
   .h2 { font-size: 34px; line-height: 38px; }
   .section-heading { max-width: 100%; }
 
-  .screens { justify-content: center; gap: 36px 28px; }
+  .screens { flex-wrap: wrap; justify-content: center; gap: 36px 28px; }
+  .phone-frame { flex: 0 0 240px; }
   .site-footer { padding: 32px 20px; }
 }
 
