@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quicky Games — Three tiny games, one app</title>
-<meta name="description" content="Quicky Games bundles three hand-drawn games — Flappy Crow, 2048 and Tango — for a quick coffee-break play. No sign-up, no waiting.">
+<title>Quicky Games — Four tiny games, one app</title>
+<meta name="description" content="Quicky Games bundles four hand-drawn games — Piñata, Tumbling Crow, Lotería Rush and Salsa — for a quick coffee-break play. No sign-up, no waiting.">
 <link rel="stylesheet" href="css/variables.css">
 <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -28,9 +28,9 @@
 <section id="top" class="hero">
   <div class="container hero__inner">
     <div class="hero__copy">
-      <span class="hero__eyebrow">Three tiny games, one app</span>
+      <span class="hero__eyebrow">Four tiny games, one app</span>
       <h1 class="hero__title">Quick games for the in-between moments</h1>
-      <p class="hero__lede">Flap, merge and puzzle your way through a coffee break. No sign-up, no waiting — just tap and play.</p>
+      <p class="hero__lede">Swing, flap, match and solve your way through a coffee break. No sign-up, no waiting — just tap and play.</p>
       <div class="hero__actions">
         <a href="#" class="btn btn--tertiary">
           <span class="btn__face" aria-hidden="true"></span>
@@ -42,14 +42,6 @@
         </a>
       </div>
     </div>
-    <div class="hero__art">
-      <span class="art art--crow-flap" role="img" aria-label="Crow" style="width: 260px; height: 260px"></span>
-    </div>
-  </div>
-  <div class="hero__scenery">
-    <span class="art art--bush-bottom-1" role="img" aria-label="Bush" style="width: 122px; height: 120px"></span>
-    <span class="art art--bush-bottom-3" role="img" aria-label="Bush" style="width: 63px; height: 84px"></span>
-    <span class="art art--bush-bottom-1" role="img" aria-label="Bush" style="width: 151px; height: 148px"></span>
   </div>
 </section>
 
@@ -58,35 +50,52 @@
   <section id="about" class="section">
     <div class="section-heading section-heading--wide">
       <h2 class="h2">About</h2>
-      <p class="lede">Quicky Games is a little arcade made by <strong>Skyfenix Studio</strong>. It bundles three hand-drawn games that each fit in a spare minute — no tutorials, no levels to grind, no account to make. Open the app, pick a game, chase your best score.</p>
+      <p class="lede">Quicky Games is a little arcade made by <strong>Skyfenix Studio</strong>. It bundles four hand-drawn games inspired by Mexican food, celebrations and traditional games — think Lotería cards, piñatas, salsa and cacti. Each one fits in a spare minute — no tutorials, no levels to grind, no account to make. Open the app, pick a game, chase your best score.</p>
     </div>
-    <div class="games-grid">
+    <div class="game-group">
+      <h3 class="game-group__title">Dexterity</h3>
+      <div class="games-grid">
       <div class="game">
         <div class="game-card">
-          <div class="art art--flappy-scene game-card__thumb" role="img" aria-label="Flappy Crow">
-            <img src="img/brand/thumbnail-flappy.png" alt="Flappy Crow" />
+          <div class="game-card__thumb">
+            <img src="img/brand/thumbnail-pinata.png" alt="Piñata game icon: a colourful piñata" />
           </div>
-          <span class="game-card__title">Flappy Crow</span>
+          <span class="game-card__title">Piñata</span>
         </div>
-        <p class="game__desc">Keep the crow flying as far as you can. Tap the sky to flap, and mind the bushes.</p>
+        <p class="game__desc">Tap the piñata as it swings to knock out candy. Aim for the center, and watch out — it speeds up with every hit!</p>
       </div>
       <div class="game">
         <div class="game-card">
-          <div class="game-card__thumb chip-2048" role="img" aria-label="2048 tile">
-            <img src="img/brand/thumbnail-2048.png" alt="2048" />
+          <div class="game-card__thumb">
+            <img src="img/brand/thumbnail-tumbling.png" alt="Tumbling Crow game icon: a crow flying between cacti" />
           </div>
-          <span class="game-card__title">2048</span>
+          <span class="game-card__title">Tumbling Crow</span>
         </div>
-        <p class="game__desc">Reach the 2048 tile by merging matching numbers. Mind the board — don't fill it up!</p>
+        <p class="game__desc">Keep the crow flying by tapping your screen! Avoid those cacti and paper decorations for a smooth flight.</p>
+      </div>
+      </div>
+    </div>
+    <div class="game-group">
+      <h3 class="game-group__title">Mental Speed</h3>
+      <div class="games-grid">
+      <div class="game">
+        <div class="game-card">
+          <div class="game-card__thumb">
+            <img src="img/brand/thumbnail-loteria.png" alt="Lotería Rush game icon: a Lotería card" />
+          </div>
+          <span class="game-card__title">Lotería Rush</span>
+        </div>
+        <p class="game__desc">Find the card shown at the top and tap it on your board as quickly as you can. Let's see who can fill their board the fastest!</p>
       </div>
       <div class="game">
         <div class="game-card">
-          <div class="art art--sun game-card__thumb" role="img" aria-label="Tango">
-            <img src="img/brand/thumbnail-tango.png" alt="Tango" />
+          <div class="game-card__thumb">
+            <img src="img/brand/thumbnail-salsa.png" alt="Salsa game icon: bowls of red and green salsa" />
           </div>
-          <span class="game-card__title">Tango</span>
+          <span class="game-card__title">Salsa</span>
         </div>
-        <p class="game__desc">Fill the grid with suns and moons following the rules. Every row and column needs its balance.</p>
+        <p class="game__desc">Fill the grid so that each row and column has exactly three red salsas and three green salsas. But, you can't have more than two of the same salsa next to each other.</p>
+      </div>
       </div>
     </div>
   </section>
@@ -95,13 +104,16 @@
     <h2 class="h2">A look inside</h2>
     <div class="screens">
       <div class="phone-frame">
-        <img src="img/screenshots/flappy.jpg" alt="Flappy Crow screenshot" width="240" height="480" loading="lazy">
+        <img src="img/screenshots/pinata.jpg" alt="Piñata screenshot" width="240" height="520" loading="lazy">
       </div>
       <div class="phone-frame">
-        <img src="img/screenshots/2048.jpg" alt="2048 screenshot" width="240" height="480" loading="lazy">
+        <img src="img/screenshots/tumbling-crow.jpg" alt="Tumbling Crow screenshot" width="240" height="520" loading="lazy">
       </div>
       <div class="phone-frame">
-        <img src="img/screenshots/tango.jpg" alt="Tango screenshot" width="240" height="480" loading="lazy">
+        <img src="img/screenshots/loteria-rush.jpg" alt="Lotería Rush screenshot" width="240" height="520" loading="lazy">
+      </div>
+      <div class="phone-frame">
+        <img src="img/screenshots/salsa.jpg" alt="Salsa screenshot" width="240" height="520" loading="lazy">
       </div>
     </div>
   </section>
@@ -122,7 +134,7 @@
       </details>
       <details class="faq-item">
         <summary>Can I play offline?<span class="faq-plus">+</span></summary>
-        <p>Yes — all three games run entirely on your device, so a plane or a basement is fine. Only the ads need a connection to load.</p>
+        <p>Yes — all four games run entirely on your device, so a plane or a basement is fine. Only the ads need a connection to load.</p>
       </details>
       <details class="faq-item">
         <summary>What happens to my scores if I switch phones?<span class="faq-plus">+</span></summary>
