@@ -25,7 +25,7 @@
 - [x] 5. Responsive layout
   - Note: breakpoints ≤900px (tablet) and ≤600px (phone); hero scene sits below the copy with a fixed-px ground strip; screenshots scroll horizontally on phones.
 - [x] 6. Check in browser + commit
-  - Note: checked at 375, 768 and 1280: no overflow, all images load, no old game names. Open item: white hero title on the sky is ~2.3:1 contrast (below AA 3:1 for large text); decide whether to change.
+  - Note: checked at 375, 768 and 1280: no overflow, all images load, no old game names. Hero title changed from white (~2.3:1) to heading purple #49117C (5.5–6.1:1), now passes WCAG AA.
 
 ## Context
 The app was redesigned (design_spec.md, Decisions Log 2026-12-03): 2048 dropped, Tango → Salsa, Flappy Crow → Tumbling Crow, Piñata and Lotería Rush added, shared Mexican theme, palette v2. The website (`/Users/susana/Documents/QuickyGames-web`, plain HTML + CSS) still shows the old 3 games and old colours, and it isn't responsive. Goal: match the site to the new app.

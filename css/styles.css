@@ -105,9 +105,10 @@ a:hover { color: var(--color-primary-action-hover); }
   font-family: var(--font-family-display);
   font-size: 72px;
   line-height: 72px;
-  color: var(--color-on-heading-text);
+  /* Heading purple on the sky ≈ 5.5:1 (passes WCAG AA); white was ≈ 2.3:1 */
+  color: var(--color-heading-text);
   text-wrap: pretty;
-  text-shadow: 4px 4px 8px var(--color-hard-border);
+  text-shadow: 3px 3px 0 rgba(244, 244, 244, 0.45);
 }
 .hero__lede {
   margin: 0;
