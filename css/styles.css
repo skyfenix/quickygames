@@ -112,6 +112,7 @@ a:hover { color: var(--color-primary-action-hover); }
 }
 .hero__lede {
   margin: 0;
+  font-weight: 500;
   max-width: 30ch;
   font-size: 20px;
   line-height: 30px;
